@@ -1,0 +1,26 @@
+{
+  "app": "media-gallery",
+  "name": "معرض الجهاز",
+  "desc": "كل صور وفيديوهات جهازك في مكان واحد: بحث فوري، وتعديل الصور والفيديو، وحذف المكرر",
+  "icon": "https://raw.githubusercontent.com/const-tech/releases/main/media-gallery/icon.png",
+  "version": "1.2",
+  "date": "2026-12-12",
+  "url": "https://raw.githubusercontent.com/const-tech/releases/main/media-gallery/MediaGallery-Setup-1.2.exe",
+  "download": "https://raw.githubusercontent.com/const-tech/releases/main/media-gallery/MediaGallery-Setup.exe",
+  "size": 78741041,
+  "sha256": "5dc272f1e4a28f15166029d76932531ea2b3c236d56ebea4a6d3a0700b6be0ca",
+  "notes": [
+    "إصلاح نافذة تحويل الصور: اختيار «الأصل» أو «كما هي» كان يبدأ التحويل فوراً، وصار ينتظر ضغطك على «ابدأ التحويل»."
+  ],
+  "history": [
+    {
+      "version": "1.1",
+      "date": "2026-12-12",
+      "notes": [
+        "نافذة تأكيد واضحة قبل أي حذف: «هل أنت متأكد؟ لا يمكن التراجع»، وتنبّهك إذا كان الملف على فلاش بلا سلة محذوفات.",
+        "خطوة تأكيد ثانية قبل حذف البرنامج نفسه.",
+        "صفحة «برامجنا» فيها «منظّف الجهاز» للتحميل، وأي برنامج جديد ننشره يظهر فيها وحده."
+      ]
+    }
+  ]
+}

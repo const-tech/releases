@@ -1,0 +1,24 @@
+{
+  "programs": [
+    {
+      "app": "media-gallery",
+      "name": "معرض الجهاز",
+      "desc": "كل صور وفيديوهات جهازك في مكان واحد: بحث فوري، وتعديل الصور والفيديو، وحذف المكرر",
+      "version": "1.2",
+      "date": "2026-12-12",
+      "size": 78741041,
+      "url": "https://raw.githubusercontent.com/const-tech/releases/main/media-gallery/MediaGallery-Setup-1.2.exe",
+      "icon": "https://raw.githubusercontent.com/const-tech/releases/main/media-gallery/icon.png"
+    },
+    {
+      "app": "pc-cleaner",
+      "name": "منظّف الجهاز",
+      "desc": "تنظيف الملفات المؤقتة، وحذف المجلدات الفارغة والملفات المكررة، ومعرفة أين تذهب مساحة جهازك",
+      "version": "1.5",
+      "date": "2026-12-12",
+      "size": 34066570,
+      "url": "https://raw.githubusercontent.com/const-tech/releases/main/pc-cleaner/PCCleaner-Setup-1.5.exe",
+      "icon": "https://raw.githubusercontent.com/const-tech/releases/main/pc-cleaner/icon.png"
+    }
+  ]
+}

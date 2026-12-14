@@ -1,0 +1,17 @@
+{
+  "app": "pc-cleaner",
+  "name": "منظّف الجهاز",
+  "desc": "تنظيف الملفات المؤقتة، وحذف المجلدات الفارغة والملفات المكررة، ومعرفة أين تذهب مساحة جهازك",
+  "icon": "https://raw.githubusercontent.com/const-tech/releases/main/pc-cleaner/icon.png",
+  "version": "1.5",
+  "date": "2026-12-12",
+  "url": "https://raw.githubusercontent.com/const-tech/releases/main/pc-cleaner/PCCleaner-Setup-1.5.exe",
+  "size": 34066570,
+  "sha256": "bf449762371b833eb11f396a1719d41e54ceefeef4097104231128742116c95c",
+  "notes": [
+    "صفحة «برامجنا» فيها «معرض الجهاز» للتحميل: كل صور وفيديوهات جهازك في مكان واحد. وأي برنامج جديد ننشره يظهر فيها وحده.",
+    "نافذة التأكيد قبل كل حذف أو تنظيف صارت أوضح: «هل أنت متأكد؟ لا يمكن التراجع».",
+    "خطوة تأكيد ثانية قبل حذف البرنامج نفسه."
+  ],
+  "history": []
+}
