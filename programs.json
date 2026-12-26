@@ -1,0 +1,54 @@
+{
+  "programs": [
+    {
+      "app": "accounts-vault",
+      "name": "خزنة الحسابات",
+      "desc": "كل حساباتك وكلمات مرورك وأرقامك السرية في ملف مشفّر على جهازك، لا يُفتح إلا بكلمة مرورك",
+      "version": "1.5",
+      "date": "2026-12-26",
+      "size": 35002704,
+      "url": "https://raw.githubusercontent.com/const-tech/releases/main/accounts-vault/AccountsVault-Setup-1.5.exe",
+      "icon": "https://raw.githubusercontent.com/const-tech/releases/main/accounts-vault/icon.png"
+    },
+    {
+      "app": "customer-finder",
+      "name": "باحث العملاء",
+      "desc": "أرقام وإيميلات الشركات من خرائط قوقل حسب المدينة والنشاط، وتصديرها إلى اكسل، والإرسال لها على واتساب",
+      "version": "2.2",
+      "date": "2026-12-23",
+      "size": 27216783,
+      "url": "https://raw.githubusercontent.com/const-tech/releases/main/customer-finder/LeadFinder-Setup-2.2.exe",
+      "icon": "https://raw.githubusercontent.com/const-tech/releases/main/customer-finder/icon.png"
+    },
+    {
+      "app": "media-gallery",
+      "name": "معرض الجهاز",
+      "desc": "كل صور وفيديوهات جهازك في مكان واحد: بحث فوري، وتعديل الصور والفيديو، وحذف المكرر",
+      "version": "1.3",
+      "date": "2026-12-23",
+      "size": 79061833,
+      "url": "https://raw.githubusercontent.com/const-tech/releases/main/media-gallery/MediaGallery-Setup-1.3.exe",
+      "icon": "https://raw.githubusercontent.com/const-tech/releases/main/media-gallery/icon.png"
+    },
+    {
+      "app": "pc-cleaner",
+      "name": "منظّف الجهاز",
+      "desc": "تنظيف الملفات المؤقتة، وحذف المجلدات الفارغة والملفات المكررة، ومعرفة أين تذهب مساحة جهازك",
+      "version": "1.7",
+      "date": "2026-12-23",
+      "size": 34388201,
+      "url": "https://raw.githubusercontent.com/const-tech/releases/main/pc-cleaner/PCCleaner-Setup-1.7.exe",
+      "icon": "https://raw.githubusercontent.com/const-tech/releases/main/pc-cleaner/icon.png"
+    },
+    {
+      "app": "phone-manager",
+      "name": "سي للجوال",
+      "desc": "نسخ احتياطي للجوال، وتصفح ملفاته، وتصدير محادثات الواتساب والأسماء وحذف المكرر، وفرز الصور، وفحص الأمان. يوم تجربة مجاني ثم 120 ريال للسنة",
+      "version": "1.3",
+      "date": "2026-12-23",
+      "size": 48910128,
+      "url": "https://raw.githubusercontent.com/const-tech/releases/main/phone-manager/PhoneManager-Setup-1.3.exe",
+      "icon": "https://raw.githubusercontent.com/const-tech/releases/main/phone-manager/icon.png"
+    }
+  ]
+}
